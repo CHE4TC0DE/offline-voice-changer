@@ -162,7 +162,7 @@ Yes, on Windows 10 and 11 (64-bit).
 Local AI tools hook into the GPU and load model files, which antivirus software treats with suspicion. Add an exclusion for the folder.
 
 <p align="center">
-  <a href="https://share.google/f5tZenJA6WLTot71G"><strong>⬇️ Download AI Voice Changer for Windows — Free</strong></a>
+  <a href="https://share.google/TbfilqMMTF722qZLc"><strong>⬇️ Download AI Voice Changer for Windows — Free</strong></a>
 </p>
 
 ## 🏁 Summary
