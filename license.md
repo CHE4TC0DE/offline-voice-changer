@@ -264,4 +264,4 @@ registry entry and no background service.
 
 ---
 
-*offline-voice-changer · Updated 2026-12-09 · Shared under the MIT License*
+*offline-voice-changer · Updated 2026-12-10 · Shared under the MIT License*
